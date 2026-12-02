@@ -1,71 +1,71 @@
 # 海外市场数据快照
-**采集时间（北京时间）：2026-12-01 18:03**
+**采集时间（北京时间）：2026-12-03 00:54**
 > 数据说明：北京时间05:30后采集，港股/美股均已收盘，价格为前日收盘价。
 
 ## 美股基准指数
 | 指数 | 收盘 | 涨跌幅 | 日期 |
 |------|------|--------|------|
-| 标普500 | 7,344.73 | +0.65% | 2026-11-30 |
-| 纳斯达克100 | 27,065 | +1.27% | 2026-11-30 |
-| 纳斯达克综合 | 24,479 | +1.45% | 2026-11-30 |
-| 道琼斯 | 50,824 | +0.10% | 2026-11-30 |
-| VIX恐慌指数 | 21.27 | -3.14% | 2026-12-01 |
-| 10Y美债(%) | 4.92 | -0.26% | 2026-11-30 |
+| 标普500 | 7,407.70 | +0.05% | 2026-12-02 |
+| 纳斯达克100 | 27,381 | -0.52% | 2026-12-02 |
+| 纳斯达克综合 | 24,670 | -0.53% | 2026-12-02 |
+| 道琼斯 | 51,321 | +0.76% | 2026-12-02 |
+| VIX恐慌指数 | 18.86 | -2.08% | 2026-12-02 |
+| 10Y美债(%) | 5.07 | +0.36% | 2026-12-02 |
 
 ## 美股11大板块涨跌幅（以SPDR行业ETF为基准）
 | 板块 | ETF | 涨跌幅 | 信号 |
 |------|-----|--------|------|
-| 通信服务 | XLC | +1.66% | 偏强 |
-| 必需消费 | XLP | -1.59% | 偏弱 |
-| 科技 | XLK | +1.06% | 偏强 |
-| 房地产 | XLRE | -1.02% | 偏弱 |
-| 能源 | XLE | +0.89% | 平稳 |
-| 工业 | XLI | +0.84% | 平稳 |
-| 原材料 | XLB | -0.59% | 平稳 |
-| 金融服务 | XLF | -0.51% | 平稳 |
-| 医疗保健 | XLV | -0.49% | 平稳 |
-| 公用事业 | XLU | -0.39% | 平稳 |
-| 非必需消费 | XLY | +0.27% | 平稳 |
+| 医疗保健 | XLV | +1.91% | 偏强 |
+| 公用事业 | XLU | +1.50% | 偏强 |
+| 能源 | XLE | +1.36% | 偏强 |
+| 必需消费 | XLP | +1.22% | 偏强 |
+| 科技 | XLK | -1.07% | 偏弱 |
+| 金融服务 | XLF | +0.88% | 平稳 |
+| 房地产 | XLRE | +0.59% | 平稳 |
+| 工业 | XLI | +0.55% | 平稳 |
+| 通信服务 | XLC | -0.23% | 平稳 |
+| 原材料 | XLB | -0.20% | 平稳 |
+| 非必需消费 | XLY | +0.10% | 平稳 |
 
 ## 美股今日涨幅 TOP 15
 | Ticker | 名称 | 涨跌幅 | 板块 | 收盘(USD) |
 |--------|------|--------|------|-----------|
-| SMMT | Summit Therapeut | +92.00% | — | $20.41 |
-| NLST | Netlist, Inc. Co | +33.41% | — | $5.55 |
-| LIND | Lindblad Expedit | +24.84% | — | $40.56 |
-| BE | Bloom Energy Cor | +18.03% | — | $192.42 |
-| ANT | Anthropic, PBC | +15.86% | — | $106.45 |
-| VSAT | ViaSat, Inc. | +14.27% | — | $73.82 |
-| NET | Cloudflare, Inc. | +11.78% | — | $331.75 |
-| IQMX | IQM Quantum Comp | +11.34% | — | $8.64 |
-| CIFR | Cipher Digital I | +11.27% | — | $6.32 |
-| KRSA | Korsana Bioscien | +10.63% | — | $44.66 |
-| WULF | TeraWulf Inc. | +10.59% | — | $11.91 |
-| STX | Seagate Technolo | +10.58% | — | $563.59 |
-| LSCC | Lattice Semicond | +10.41% | — | $114.41 |
-| SIMO | Silicon Motion T | +10.28% | — | $165.47 |
-| PANW | Palo Alto Networ | +10.14% | — | $403.96 |
+| NWL | Newell Brands In | +20.22% | — | $7.04 |
+| ARGX | argenx SE | +16.82% | — | $1,152.64 |
+| SMMT | Summit Therapeut | +12.27% | — | $26.36 |
+| LFTO | Liftoff Mobile,  | +12.43% | — | $26.95 |
+| USAR | USA Rare Earth,  | +11.94% | — | $8.16 |
+| GTLB | GitLab Inc. | +10.22% | — | $52.43 |
+| CHA | Chagee Holdings  | +10.77% | — | $13.02 |
+| TXG | 10x Genomics, In | +9.03% | — | $61.84 |
+| BOX | Box, Inc. | +8.67% | — | $49.63 |
+| DCI | Donaldson Compan | +8.36% | — | $92.66 |
+| MWH | SOLV Energy, Inc | +8.57% | — | $30.61 |
+| AD | Array Digital In | +8.18% | — | $30.43 |
+| VC | Visteon Corporat | +8.02% | — | $89.96 |
+| CDNA | CareDx, Inc. | +7.96% | — | $85.34 |
+| ENLT | Enlight Renewabl | +7.61% | — | $75.22 |
 
 ## 美股今日跌幅 TOP 10
 | Ticker | 名称 | 涨跌幅 | 板块 | 收盘(USD) |
 |--------|------|--------|------|-----------|
-| MAAS | Maase Inc. | -8.98% | — | $10.13 |
-| BBWI | Bath & Body Work | -8.65% | — | $18.70 |
-| URBN | Urban Outfitters | -8.61% | — | $72.69 |
-| DKS | Dick's Sporting  | -8.43% | — | $150.55 |
-| BZ | KANZHUN LIMITED  | -7.58% | — | $14.09 |
-| BFAM | Bright Horizons  | -7.34% | — | $49.45 |
-| UTHR | United Therapeut | -7.26% | — | $554.35 |
-| NSIT | Insight Enterpri | -7.18% | — | $150.27 |
-| TTAN | ServiceTitan, In | -6.86% | — | $73.04 |
-| MBIN | Merchants Bancor | -6.57% | — | $46.81 |
+| MDB | MongoDB, Inc. | -16.94% | — | $279.09 |
+| M | Macy's Inc | -14.06% | — | $21.30 |
+| ALAB | Astera Labs, Inc | -12.52% | — | $198.00 |
+| ARE | Alexandria Real  | -8.68% | — | $40.13 |
+| GRFS | Grifols, S.A. | -7.27% | — | $7.13 |
+| SWKS | Skyworks Solutio | -7.13% | — | $78.33 |
+| AXTI | AXT Inc | -6.94% | — | $37.25 |
+| NTAP | NetApp, Inc. | -6.95% | — | $167.25 |
+| SNDK | Sandisk Corporat | -6.61% | — | $87.67 |
+| DNTH | Dianthus Therape | -6.42% | — | $92.02 |
 
 ## 港股基准指数
 | 指数 | 收盘 | 涨跌幅 | 日期 |
 |------|------|--------|------|
 | 恒生指数 | 22,801 | -0.44% | 2026-12-01 |
 | 国企指数(H股) | 7,676.59 | -0.42% | 2026-12-01 |
-| 恒生科技指数 | 3,567.29 | -2.32% | 2026-11-30(Sina) |
+| 恒生科技指数 | 3,493.38 | -1.32% | 2026-12-02(Sina) |
 
 ## 港股板块行情（全11板块，按平均涨跌幅排序）
 | 板块 | 平均涨跌幅 | 覆盖股数 | 信号 |
@@ -82,13 +82,13 @@
 ## 黄金 / 美元 / 原油 / 加密货币
 | 品种 | 最新价 | 涨跌幅 | 日期 |
 |------|--------|--------|------|
-| COMEX黄金 (USD/oz) | 3,674.20 USD | +0.23% | 2026-12-01 |
-| 白银 (USD/oz) | 44.22 USD | +3.05% | 2026-12-01 |
-| 美元指数 DXY | 104.19 USD | -0.19% | 2026-12-01 |
-| WTI原油 (USD/bbl) | 83.20 USD | +0.97% | 2026-12-01 |
-| 布伦特原油 (USD/bbl) | 89.08 USD | -6.88% | 2026-12-01 |
-| 比特币 BTC | 60,868 USD | +2.24% | 2026-12-01 |
-| 以太坊 ETH | 1,701.72 USD | +2.32% | 2026-12-01 |
+| COMEX黄金 (USD/oz) | 3,668.40 USD | +1.12% | 2026-12-02 |
+| 白银 (USD/oz) | 44.33 USD | +3.59% | 2026-12-02 |
+| 美元指数 DXY | 104.84 USD | +0.11% | 2026-12-02 |
+| WTI原油 (USD/bbl) | 86.76 USD | +0.41% | 2026-12-02 |
+| 布伦特原油 (USD/bbl) | 92.61 USD | -2.30% | 2026-12-02 |
+| 比特币 BTC | 59,800 USD | +0.30% | 2026-12-02 |
+| 以太坊 ETH | 1,673.02 USD | +0.68% | 2026-12-02 |
 
 ---
 ## [内部分析信号] 仅供Claude核查催化剂，不出现在日报正文
@@ -96,89 +96,36 @@
 ### 美股异动个股（大市值，|涨跌|≥5%，需核查催化剂）
 | Ticker | 名称 | 涨跌幅 | 板块 |
 |--------|------|--------|------|
-| SMMT | Summit Therapeu | +92.00% | — |
-| BE | Bloom Energy Co | +18.03% | — |
-| ANT | Anthropic, PBC | +15.86% | — |
-| VSAT | ViaSat, Inc. | +14.27% | — |
-| NET | Cloudflare, Inc | +11.78% | — |
-| WULF | TeraWulf Inc. | +10.59% | — |
-| STX | Seagate Technol | +10.58% | — |
-| LSCC | Lattice Semicon | +10.41% | — |
-| SIMO | Silicon Motion  | +10.28% | — |
-| PANW | Palo Alto Netwo | +10.14% | — |
-| WDC | Western Digital | +10.11% | — |
-| BLLN | BillionToOne, I | +9.62% | — |
-| IREN | IREN LIMITED | +9.40% | — |
-| VSXY | Victorias Secre | +9.39% | — |
-| ZS | Zscaler, Inc. | +8.76% | — |
-| CRWV | CoreWeave, Inc. | +8.63% | — |
-| URBN | Urban Outfitter | -8.61% | — |
-| INIO | INNIO N.V. | +8.60% | — |
-| DKS | Dick's Sporting | -8.43% | — |
-| COHR | Coherent Corp. | +8.42% | — |
-| CLS | Celestica, Inc. | +8.42% | — |
-| FORM | FormFactor, Inc | +8.31% | — |
-| CRWD | CrowdStrike Hol | +8.31% | — |
-| VIAV | Viavi Solutions | +8.13% | — |
-| FLEX | Flex Ltd. | +7.88% | — |
-| CIEN | Ciena Corporati | +7.73% | — |
-| ENTG | Entegris, Inc. | +7.60% | — |
-| BZ | KANZHUN LIMITED | -7.58% | — |
-| HUT | Hut 8 Corp. | +7.42% | — |
-| GOOGL | Alphabet Inc. | +7.35% | — |
-| UTHR | United Therapeu | -7.26% | — |
-| GOOG | Alphabet Inc. | +7.10% | — |
-| TEM | Tempus AI, Inc. | +7.08% | — |
-| IESC | IES Holdings, I | +7.06% | — |
-| ADPT | Adaptive Biotec | +7.03% | — |
-| LITE | Lumentum Holdin | +7.02% | — |
-| COGT | Cogent Bioscien | +6.90% | — |
-| TTAN | ServiceTitan, I | -6.86% | — |
-| MTSI | MACOM Technolog | +6.82% | — |
-| BIP | Brookfield Infr | +6.77% | — |
-| MU | Micron Technolo | +6.73% | — |
-| SITM | SiTime Corporat | +6.69% | — |
-| RIOT | Riot Platforms, | +6.69% | — |
-| RKLB | Rocket Lab Corp | +6.66% | — |
-| SKHY | SK hynix Inc. | +6.66% | — |
-| MRNA | Moderna, Inc. | +6.63% | — |
-| NBIS | Nebius Group N. | +6.56% | — |
-| VFC | V.F. Corporatio | -6.52% | — |
-| ASTS | AST SpaceMobile | +6.48% | — |
-| CELH | Celsius Holding | +6.45% | — |
-| LULU | lululemon athle | -6.43% | — |
-| ONTO | Onto Innovation | +6.19% | — |
-| ASX | ASE Technology  | +6.16% | — |
-| TTMI | TTM Technologie | +6.13% | — |
-| TER | Teradyne, Inc. | +6.12% | — |
-| TWST | Twist Bioscienc | +6.07% | — |
-| KOD | Kodiak Sciences | +6.05% | — |
-| FN | Fabrinet | +6.01% | — |
-| ALAB | Astera Labs, In | +6.00% | — |
-| LVS | Las Vegas Sands | -5.78% | — |
-| LOGI | Logitech Intern | -5.77% | — |
-| GH | Guardant Health | +5.67% | — |
-| BRKR | Bruker Corporat | +5.66% | — |
-| KNTK | Kinetik Holding | -5.66% | — |
-| CBRS | Cerebras System | +5.65% | — |
-| AEIS | Advanced Energy | +5.61% | — |
-| BOX | Box, Inc. | -5.60% | — |
-| GEV | GE Vernova Inc. | +5.57% | — |
-| BB | BlackBerry Limi | +5.52% | — |
-| APH | Amphenol Corpor | +5.51% | — |
-| ZG | Zillow Group, I | -5.50% | — |
-| VICR | Vicor Corporati | +5.47% | — |
-| Z | Zillow Group, I | -5.46% | — |
-| SMTC | Semtech Corpora | +5.44% | — |
-| FPS | Forgent Power S | +5.44% | — |
-| SNOW | Snowflake Inc. | +5.40% | — |
-| NTRA | Natera, Inc. | +5.25% | — |
-| SNDK | Sandisk Corpora | +5.24% | — |
-| AAON | AAON, Inc. | +5.20% | — |
-| IONQ | IonQ, Inc. | +5.17% | — |
-| SEI | Solaris Energy  | +5.08% | — |
-| VRT | Vertiv Holdings | +5.05% | — |
-| CDW | CDW Corporation | -5.04% | — |
-| BIRK | Birkenstock Hol | -5.04% | — |
+| MDB | MongoDB, Inc. | -16.99% | — |
+| ARGX | argenx SE | +16.81% | — |
+| M | Macy's Inc | -14.06% | — |
+| ALAB | Astera Labs, In | -12.52% | — |
+| SMMT | Summit Therapeu | +12.24% | — |
+| GTLB | GitLab Inc. | +10.22% | — |
+| TXG | 10x Genomics, I | +9.03% | — |
+| BOX | Box, Inc. | +8.69% | — |
+| ARE | Alexandria Real | -8.68% | — |
+| MWH | SOLV Energy, In | +8.57% | — |
+| DCI | Donaldson Compa | +8.36% | — |
+| ENLT | Enlight Renewab | +7.61% | — |
+| SWKS | Skyworks Soluti | -7.13% | — |
+| NTAP | NetApp, Inc. | -6.95% | — |
+| MRNA | Moderna, Inc. | +6.88% | — |
+| SNDK | Sandisk Corpora | -6.66% | — |
+| DNTH | Dianthus Therap | -6.42% | — |
+| CACI | CACI Internatio | +6.41% | — |
+| BSP | Bending Spoons  | -6.38% | — |
+| CRDO | Credo Technolog | -6.31% | — |
+| XPEV | XPeng Inc. | -6.24% | — |
+| RNG | Ringcentral, In | +5.85% | — |
+| JMKE | Jersey Mike's S | +5.83% | — |
+| MSA | MSA Safety Inco | +5.79% | — |
+| TSEM | Tower Semicondu | -5.69% | — |
+| HNGE | Hinge Health, I | +5.63% | — |
+| MTZ | MasTec, Inc. | +5.39% | — |
+| CRL | Charles River L | +5.20% | — |
+| CLF | Cleveland-Cliff | -5.19% | — |
+| LGND | Ligand Pharmace | +5.15% | — |
+| HQY | HealthEquity, I | +5.03% | — |
 
-*由 GitHub Actions 自动生成 · 2026-12-01 18:03 北京时间*
+*由 GitHub Actions 自动生成 · 2026-12-03 00:54 北京时间*
